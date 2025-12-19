@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>777142482732-j652ocg8ki89jhrdv8p1iki3hq5tl6cd.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.777142482732-j652ocg8ki89jhrdv8p1iki3hq5tl6cd</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>777142482732-rmbpjj28jee84a5glufd8m4okchhg0cd.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyAsgsTJC-3AHw7g7NbAkIrvIn3C5Z36Oy0</string>
+	<key>GCM_SENDER_ID</key>
+	<string>777142482732</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.galaxies.firebase</string>
+	<key>PROJECT_ID</key>
+	<string>my-expo-app-ee30d</string>
+	<key>STORAGE_BUCKET</key>
+	<string>my-expo-app-ee30d.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:777142482732:ios:c973c2456ac6880295de89</string>
+</dict>
+</plist>

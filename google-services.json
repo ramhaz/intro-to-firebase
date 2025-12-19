@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "777142482732",
+    "project_id": "my-expo-app-ee30d",
+    "storage_bucket": "my-expo-app-ee30d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:777142482732:android:8dcac71af2f63e5b95de89",
+        "android_client_info": {
+          "package_name": "com.galaxies.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPx20W2fO2a6O2j8QtXe3P1kxR91PHtDw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
